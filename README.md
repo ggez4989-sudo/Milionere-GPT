@@ -3,10 +3,10 @@
 **Millionere GPT** is a Fabric client mod for Minecraft 1.21.4. The project starts with a clean, testable foundation for an in-game progression assistant.
 
 ## Current version
-- Fabric client mod scaffold
-- Press **右**? No — press **M** to open the Millionere GPT dashboard.
+- Fabric client mod scaffold.
+- Press **M** to open the Millionere GPT dashboard.
 - Dashboard placeholder for progress toward the 1,000,000 target.
-- No autonomous gameplay or market actions are enabled.
+- No autonomous gameplay or market actions are enabled yet.
 
 ## Requirements
 - Minecraft 1.21.4
@@ -15,7 +15,7 @@
 - Fabric API
 
 ## Build
-Install Gradle 8.12 or use the included GitHub Actions build. Run:
+Install Gradle 8.12 or use the GitHub Actions build. Run:
 
 ```bash
 gradle build
