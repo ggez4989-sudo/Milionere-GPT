@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "millioneregpt",
+  "version": "${version}",
+  "name": "Millionere GPT",
+  "description": "A progression assistant and dashboard for Minecraft.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.millioneregpt.MillionereGPTClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
